@@ -4,6 +4,9 @@
 
 2.instalar dependencias 
 
+````
 npm install
 
 o year install
+
+````
