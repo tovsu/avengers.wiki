@@ -2,7 +2,7 @@
 
 1. Clonar proyectos
 
-2.instalar dependencias 
+2. instalar dependencias 
 
 ````
 npm install
